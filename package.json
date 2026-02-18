@@ -1,0 +1,15 @@
+{
+  "name": "example-nextjs-ssr",
+  "version": "1.0.0",
+  "description": "Counter app with Next.js SSR — Trapiche example",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "next": "^14.2.28",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
